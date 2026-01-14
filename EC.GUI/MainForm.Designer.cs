@@ -35,7 +35,7 @@
             txtPath = new TextBox();
             lblPath = new Label();
             panelSettings = new Panel();
-            btnTheme = new Button();
+            textBoxFontCustom = new TextBox();
             comboFont = new ComboBox();
             lblFont = new Label();
             comboEncoding = new ComboBox();
@@ -118,7 +118,7 @@
             // 
             // panelSettings
             // 
-            panelSettings.Controls.Add(btnTheme);
+            panelSettings.Controls.Add(textBoxFontCustom);
             panelSettings.Controls.Add(comboFont);
             panelSettings.Controls.Add(lblFont);
             panelSettings.Controls.Add(comboEncoding);
@@ -129,15 +129,15 @@
             panelSettings.Size = new Size(812, 89);
             panelSettings.TabIndex = 1;
             // 
-            // btnTheme
+            // textBoxFontCustom
             // 
-            btnTheme.Anchor = AnchorStyles.Right;
-            btnTheme.Location = new Point(674, 32);
-            btnTheme.Name = "btnTheme";
-            btnTheme.Size = new Size(126, 25);
-            btnTheme.TabIndex = 5;
-            btnTheme.Text = "Theme";
-            btnTheme.UseVisualStyleBackColor = true;
+            textBoxFontCustom.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            textBoxFontCustom.Location = new Point(568, 32);
+            textBoxFontCustom.Name = "textBoxFontCustom";
+            textBoxFontCustom.PlaceholderText = "Custom font";
+            textBoxFontCustom.Size = new Size(100, 23);
+            textBoxFontCustom.TabIndex = 5;
+            textBoxFontCustom.Leave += textBoxFontCustom_Leave;
             // 
             // comboFont
             // 
@@ -301,5 +301,6 @@
         private Panel panelLog;
         private RichTextBox richLog;
         private Label lblLog;
+        private TextBox textBoxFontCustom;
     }
 }
